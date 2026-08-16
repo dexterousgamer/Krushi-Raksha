@@ -1,0 +1,8 @@
+{
+  "name": "Remix KrushiRaksha",
+  "description": "AI-powered hyperlocal disaster advisory platform for farmers in Odisha converting cyclone, flood, and weather warnings into personalized agricultural actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
